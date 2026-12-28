@@ -1,0 +1,74 @@
+{
+  "modelo_escolhido": "Random Forest",
+  "linhas": {
+    "treino": 31242,
+    "validacao": 5011,
+    "teste": 7692
+  },
+  "taxa_churn": {
+    "treino": 0.058,
+    "validacao": 0.051,
+    "teste": 0.062
+  },
+  "acuracia_de_quem_diz_que_ninguem_cancela": 0.938,
+  "validacao": {
+    "Regressão logística": {
+      "pr_auc": 0.486,
+      "roc_auc": 0.888,
+      "precisao_top10": 0.351,
+      "recall_top10": 0.688
+    },
+    "Random Forest": {
+      "pr_auc": 0.522,
+      "roc_auc": 0.886,
+      "precisao_top10": 0.351,
+      "recall_top10": 0.688
+    },
+    "LightGBM": {
+      "pr_auc": 0.514,
+      "roc_auc": 0.895,
+      "precisao_top10": 0.353,
+      "recall_top10": 0.691
+    },
+    "XGBoost": {
+      "pr_auc": 0.518,
+      "roc_auc": 0.9,
+      "precisao_top10": 0.355,
+      "recall_top10": 0.695
+    }
+  },
+  "teste": {
+    "Sem modelo (aleatório)": {
+      "pr_auc": 0.062,
+      "roc_auc": 0.5,
+      "precisao_top10": 0.062,
+      "recall_top10": 0.1
+    },
+    "Regra: maior recência": {
+      "pr_auc": 0.47,
+      "roc_auc": 0.794,
+      "precisao_top10": 0.391,
+      "recall_top10": 0.627
+    },
+    "Random Forest": {
+      "pr_auc": 0.512,
+      "roc_auc": 0.865,
+      "precisao_top10": 0.398,
+      "recall_top10": 0.637
+    }
+  },
+  "divisao_random_forest_sem_ajuste": {
+    "aleatoria": {
+      "pr_auc": 0.509,
+      "roc_auc": 0.867,
+      "precisao_top10": 0.369,
+      "recall_top10": 0.637
+    },
+    "por_periodo": {
+      "pr_auc": 0.479,
+      "roc_auc": 0.853,
+      "precisao_top10": 0.373,
+      "recall_top10": 0.598
+    }
+  }
+}
